@@ -14,6 +14,7 @@
 - Light and Dark redesigned as soft flat Adwaita. The Lunar theme is removed; Liquid Glass stays.
 - New black-and-white icon with a gear, and a new start screen.
 - The desktop executable and CLI command are `createcode`.
+- Version 4.1.0 across the app, CLI, desktop and packages.
 
 ## 4.0.0
 
